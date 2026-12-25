@@ -5,6 +5,7 @@ import { Meta } from '@components/common';
 import Article from '@components/article/Article';
 import { MetaFields } from '@types';
 
+import { META_2026, REPORT_INFO_2026 } from '@const/annual-reports/AnnualReport2026';
 import { META_2025, REPORT_INFO_2025 } from '@const/annual-reports/AnnualReport2025';
 import { META_2024, REPORT_INFO_2024 } from '@const/annual-reports/AnnualReport2024';
 import { scrollToHash } from '@utils/ScrollUtil';
@@ -24,6 +25,10 @@ const getMetaAndYearInfo = (year?: string) => {
     }
 
     switch (year) {
+        case '2026':
+            meta = META_2026;
+            reportInfo = REPORT_INFO_2026;
+            break;
         case '2025':
             meta = META_2025;
             reportInfo = REPORT_INFO_2025;

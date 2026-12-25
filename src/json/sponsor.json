@@ -961,5 +961,19 @@
             "当前总额：40.62 元"
         ],
         "proofs": []
+    },
+    {
+        "blogName": "清霜之辰",
+        "link": "/blogs/h89.cn",
+        "sponsoredAt": "2026/12/03",
+        "sponsoredMoney": "19.00 元",
+        "message": "支持站长，让服务器多运行一会～",
+        "status": "已计入总额，待后续使用",
+        "spentAt": "--",
+        "spentOn": "--",
+        "spentDetails": [
+            "当前总额：59.62 元"
+        ],
+        "proofs": []
     }
 ]

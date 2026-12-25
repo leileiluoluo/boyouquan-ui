@@ -13,6 +13,14 @@ const meta: MetaFields = {
 
 const content = (
     <>
+        {/* 2026 年度报告 */}
+        <Title level={5} style={{ marginTop: 0, marginBottom: 16, fontWeight: 'bold' }}>
+            2026 年度报告
+        </Title>
+        <Paragraph style={{ marginBottom: 8 }}>
+            <a href="/annual-reports/2026">点击查看详情！</a>
+        </Paragraph>
+
         {/* 2025 年度报告 */}
         <Title level={5} style={{ marginTop: 0, marginBottom: 16, fontWeight: 'bold' }}>
             2025 年度报告

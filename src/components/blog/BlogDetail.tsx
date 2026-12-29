@@ -304,7 +304,7 @@ export default function BlogDetail({ domain }: BlogDetailProps): React.JSX.Eleme
                                     {/* <Text type="secondary" style={{ fontSize: 12, display: 'block', marginBottom: 8 }}>
                                         专属小程序主页
                                     </Text> */}
-                                    <Text type="secondary" style={{ fontSize: 20, color: '#950707', display: 'block', marginBottom: 8 }}>
+                                    <Text type="secondary" style={{ fontSize: 18, color: '#950707', display: 'block', marginBottom: 8 }}>
                                         微信扫码获取 2026 年度报告
                                     </Text>
                                     <img

@@ -57,7 +57,7 @@ const HomePage: React.FC = () => {
                     style={{
                         width: '100%',
                         borderRadius: '12px',
-                        background: 'linear-gradient(135deg, #1a475a, #c89b3c)',
+                        background: 'linear-gradient(135deg, rgb(231, 23, 23), rgb(200, 155, 60))',
                         padding: '18px 24px',
                         display: 'flex',
                         alignItems: 'center',

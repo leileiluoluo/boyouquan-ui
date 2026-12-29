@@ -50,7 +50,7 @@ export default function AnnualReportGuidePage() {
                     }}
                 >
                     <img
-                        src="/assets/images/sites/snnual_reports/guide/guide.gif"
+                        src="/assets/images/sites/annual_reports/guide/guide.gif"
                         alt="年度报告获取操作演示"
                         style={{ width: '100%', maxWidth: 480, display: 'block' }}
                     />

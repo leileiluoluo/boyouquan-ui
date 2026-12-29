@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { ConfigProvider } from 'antd';
 
 import MainLayout from '@layouts/MainLayout';
 import HomePage from '@pages/HomePage';
@@ -35,6 +34,7 @@ import CertificatePage from '@pages/CertificatePage';
 import LinkGraphPage from '@pages/LinkGraphPage';
 import TestPage from '@pages/TestPage';
 import ServicePage from '@pages/ServicePage';
+import AnnualReportGuidePage from '@pages/AnnualReportGuidePage';
 
 const App: React.FC = () => {
     return (
@@ -77,6 +77,7 @@ const App: React.FC = () => {
                     <Route path="/annual-reports/:year" element={<AnnualReportPage />} />
                     <Route path="/services" element={<ServicePage />} />
                     <Route path="/test" element={<TestPage />} />
+                    <Route path="/annual-report/guide" element={<AnnualReportGuidePage />} />
                     <Route path="/404-not-found" element={<NotFoundPage />} />
                     <Route path="*" element={<NotFoundPage />} />
                 </Route>

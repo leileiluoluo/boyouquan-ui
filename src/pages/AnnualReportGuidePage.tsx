@@ -8,7 +8,6 @@ const meta: MetaFields = {
     description: '2026 年度报告。'
 }
 
-/** 操作说明文案，替换为你提供的那段文字；若为整段描述，可直接删掉步骤列表改用一个 <Text> */
 const GUIDE_STEPS = [
     '打开博友圈首页；',
     '进入博客广场页面；',
@@ -33,7 +32,7 @@ export default function AnnualReportGuidePage() {
                     padding: '32px 16px',
                 }}
             >
-                <Title level={3} style={{ margin: 0, color: '#1a475a' }}>
+                <Title level={3} style={{ margin: 0, color: '#e71717' }}>
                     2026 年度报告获取指引
                 </Title>
 
@@ -46,7 +45,7 @@ export default function AnnualReportGuidePage() {
                         background: '#f7f3ea',
                         display: 'flex',
                         justifyContent: 'center',
-                        boxShadow: '0 4px 16px rgba(26, 71, 90, 0.15)',
+                        boxShadow: '0 4px 16px rgba(231, 23, 23, 0.15)',
                     }}
                 >
                     <img
@@ -58,7 +57,7 @@ export default function AnnualReportGuidePage() {
 
                 {/* 文字说明 */}
                 <Flex vertical gap={12} style={{ width: '100%' }}>
-                    <Text strong style={{ fontSize: 16, color: '#1a475a' }}>
+                    <Text strong style={{ fontSize: 16, color: '#e71717' }}>
                         操作步骤
                     </Text>
                     {GUIDE_STEPS.map((step, index) => (
@@ -69,7 +68,7 @@ export default function AnnualReportGuidePage() {
                                     width: 22,
                                     height: 22,
                                     borderRadius: '50%',
-                                    background: 'linear-gradient(135deg, #1a475a, #c89b3c)',
+                                    background: 'linear-gradient(135deg, rgb(231, 23, 23), rgb(200, 155, 60))',
                                     color: '#fff',
                                     textAlign: 'center',
                                     lineHeight: '22px',
@@ -83,7 +82,7 @@ export default function AnnualReportGuidePage() {
                     ))}
                 </Flex>
 
-                <Link href="/home" style={{ marginTop: 8 }}>
+                <Link href="/home" style={{ marginTop: 8, color: '#e71717' }}>
                     返回首页
                 </Link>
             </Flex>

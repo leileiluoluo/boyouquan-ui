@@ -301,8 +301,11 @@ export default function BlogDetail({ domain }: BlogDetailProps): React.JSX.Eleme
                                 {/* ========== 小程序码展示区 ========== */}
                                 <Divider style={{ margin: '12px 0' }} />
                                 <div style={{ textAlign: 'center' }}>
-                                    <Text type="secondary" style={{ fontSize: 12, display: 'block', marginBottom: 8 }}>
+                                    {/* <Text type="secondary" style={{ fontSize: 12, display: 'block', marginBottom: 8 }}>
                                         专属小程序主页
+                                    </Text> */}
+                                    <Text type="secondary" style={{ fontSize: 20, color: '#950707', display: 'block', marginBottom: 8 }}>
+                                        微信扫码获取 2026 年度报告
                                     </Text>
                                     <img
                                         src={qrcodeUrl}

@@ -42,11 +42,46 @@ const getSortAndKeywordAndShowPinned = (): SortKeywordShowPinned => {
 const HomePage: React.FC = () => {
     const { sort, keyword, showPinned } = getSortAndKeywordAndShowPinned();
 
+    const handleBannerClick = () => {
+        window.location.href = '/annual-report/guide';
+    };
+
     return (
         <>
             <Meta />
             <Flex vertical gap={16}>
                 <MainContentHeader content='博友圈是博客人的专属朋友圈！我们深信每个博客背后都是一个独特的灵魂，让我们跨越山海彼此相连，一起用文字打败时间！' />
+
+                <div
+                    onClick={handleBannerClick}
+                    style={{
+                        width: '100%',
+                        borderRadius: '12px',
+                        background: 'linear-gradient(135deg, #1a475a, #c89b3c)',
+                        padding: '18px 24px',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        color: '#fff',
+                        boxShadow: '0 4px 16px rgba(26, 71, 90, 0.25)',
+                        cursor: 'pointer',
+                        transition: 'transform 0.2s ease, box-shadow 0.2s ease',
+                        textAlign: 'center',
+                        fontSize: '20px',
+                        fontWeight: 700,
+                    }}
+                    onMouseEnter={(e) => {
+                        (e.currentTarget as HTMLElement).style.transform = 'scale(1.01)';
+                        (e.currentTarget as HTMLElement).style.boxShadow = '0 6px 20px rgba(26, 71, 90, 0.35)';
+                    }}
+                    onMouseLeave={(e) => {
+                        (e.currentTarget as HTMLElement).style.transform = 'scale(1)';
+                        (e.currentTarget as HTMLElement).style.boxShadow = '0 4px 16px rgba(26, 71, 90, 0.25)';
+                    }}
+                >
+                    扫码获取您的 2026 年度报告
+                </div>
+
                 <HomeLatestNews />
                 <PCOnly>
                     <MomentsGallery />

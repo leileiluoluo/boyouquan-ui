@@ -37,7 +37,7 @@ const REPORT_INFO_2026 = {
         2026 这一年，共有 <Text strong>101</Text> 个博友发起过「<a href="/planet-shuttle" target="_blank">星球穿梭</a>」，共给大家带去 <Text strong>1594</Text> 个 IP 访问；
       </Paragraph>
       <Paragraph>
-        2026 这一年，博友圈共收到 <Text strong>620.72</Text> 元的赞助，在此衷心感谢您的支持与帮助，这些资金已<a href="/sponsor" target="_blank"><Text strong>全数</Text></a>用在了云资源的续费上！
+        2026 这一年，博友圈共收到 <Text strong>689.72</Text> 元的赞助，在此衷心感谢您的支持与帮助，这些资金已<a href="/sponsor" target="_blank"><Text strong>全数</Text></a>用在了云资源的续费上！
       </Paragraph>
       <Paragraph>
         2026 这一年，博友圈共给大家带去了 <Text strong>608579</Text> 个 IP 访问，这些 IP 来自于全国各地，分布如下（颜色愈深访问愈多）：

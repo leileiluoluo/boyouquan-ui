@@ -975,5 +975,33 @@
             "当前总额：59.62 元"
         ],
         "proofs": []
+    },
+    {
+        "blogName": "JMY Space",
+        "link": "/blogs/www.jmyjmy.top",
+        "sponsoredAt": "2026/12/31",
+        "sponsoredMoney": "69.00 元",
+        "message": "非常好的工作，支持一下～",
+        "status": "已计入总额，待后续使用",
+        "spentAt": "--",
+        "spentOn": "--",
+        "spentDetails": [
+            "当前总额：128.62 元"
+        ],
+        "proofs": []
+    },
+    {
+        "blogName": "响石潭",
+        "link": "/blogs/www.xiangshitan.com",
+        "sponsoredAt": "2027/01/01",
+        "sponsoredMoney": "19.00 元",
+        "message": "2027，博友圈相伴永久～",
+        "status": "已计入总额，待后续使用",
+        "spentAt": "--",
+        "spentOn": "--",
+        "spentDetails": [
+            "当前总额：147.62 元"
+        ],
+        "proofs": []
     }
 ]
